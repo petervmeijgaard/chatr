@@ -113,8 +113,8 @@ dependencies:
 
 devDependencies:
   '@types/eslint':
-    specifier: ^8.56.10
-    version: 8.56.10
+    specifier: ^8.56.12
+    version: 8.56.12
   '@types/node':
     specifier: ^20.14.10
     version: 20.14.10
@@ -1765,8 +1765,8 @@ packages:
       '@types/node': 20.14.10
     dev: false
 
-  /@types/eslint@8.56.10:
-    resolution: {integrity: sha512-Shavhk87gCtY2fhXDctcfS3e6FdxWkCx1iUZ9eEUbh7rTqlZT0/IzOkCOVt0fCjcFuZ9FPYfuezTBImfHCDBGQ==}
+  /@types/eslint@8.56.12:
+    resolution: {integrity: sha512-03ruubjWyOHlmljCVoxSuNDdmfZDzsrrz0P2LeJsOXr+ZwFQ+0yQIwNCwt/GYhV7Z31fgtXJTAEs+FYlEL851g==}
     dependencies:
       '@types/estree': 1.0.5
       '@types/json-schema': 7.0.15
